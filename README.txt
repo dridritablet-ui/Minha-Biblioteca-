@@ -22,3 +22,6 @@ Foram incluídas as 89 imagens das páginas do PDF na pasta covers/. As capas id
 
 PDF ADICIONAL (27 PAGINAS)
 As 27 capas do PDF enviado em 21/12/2026 foram adicionadas como pdf2-page-001.jpg a pdf2-page-027.jpg e associadas, na ordem confirmada pela usuaria, aos IDs: 1, 5, 6, 8, 15, 21, 24, 29, 30, 33, 34, 37, 39, 44, 45, 47, 48, 50, 51, 53, 56, 71, 73, 77, 87, 90, 93. A associação de Dom Casmurro (37) e Quincas Borba (39) segue a ordem corrigida pela usuaria.
+
+PDF COMPLEMENTAR (13 PAGINAS)
+As 13 capas do PDF enviado em 21/12/2026 foram incluídas como pdf3-page-001.jpg a pdf3-page-013.jpg e associadas aos IDs: 2, 3, 4, 59, 60, 61, 62, 63, 64, 65, 66, 67, 96.
