@@ -1,4 +1,4 @@
-const CACHE = "biblioteca-pessoal-pwa-v9";
+const CACHE = "biblioteca-pessoal-pwa-v10";
 const FILES = [
   "./",
   "./index.html",
